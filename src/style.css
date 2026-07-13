@@ -1,0 +1,18 @@
+@font-face {
+    font-family: 'Radiance'; 
+    src: url('../radiance-ultralightitalic.otf') format('opentype'); 
+}
+
+body {
+    align-items: center;
+    font-family: "Radiance"
+}
+
+.flex {
+    display: flex;
+    justify-content: center;
+}
+
+.vertical {
+    flex-direction: column;
+}

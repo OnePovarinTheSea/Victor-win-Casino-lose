@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="flex vertical">
+        <h1>{{ quest }}</h1>
+        <form method="post" action="test">
+            <input type="hidden" name="{{ quiz_id }}" value="{{ quiz_id }}">
+            <section class="flex">
+                {% for i in range(0, length-1, 2) %}
+                    <div class="flex vertical">
+                        <p><input type="radio" name="a" value="{{ answers[i] }}">{{ answers[i] }}</p>
+                        <p><input type="radio" name="a" value="{{ answers[i+1] }}">{{ answers[i+1] }}</p>
+                    </div>
+                    {% if i < length-1%}
+                    <p><input type="radio" name="a" value="{{ answers[-1] }}">{{ answers[-1] }}</p>
+                    {% endif %}
+                {% endfor%}
+            </section>
+
+            <p><input type="submit" value="Закончить!"></p>
+        </form>
+    </body>
+</html>
